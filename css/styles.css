@@ -1,0 +1,169 @@
+/* --- Estilos Modernos Unificados --- */
+
+/* Importar tipografía moderna */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+:root {
+    --primary-blue: #1e3a8a; /* Azul oscuro */
+    --accent-blue: #3b82f6;  /* Azul brillante */
+    --accent-green: #10b981; /* Verde esmeralda */
+    --bg-light: #f1f5f9;     /* Fondo gris suave */
+    --text-dark: #1e293b;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+}
+
+/* --- HEADER UNIFICADO --- */
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px active rgba(255,255,255,0.2);
+    padding-bottom: 1rem;
+}
+
+/* --- HEADER UNIFICADO (CORREGIDO) --- */
+header {
+    background: linear-gradient(135deg, var(--primary-blue) 0%, #172554 100%);
+    color: white;
+    padding: 2rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem !important;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.session-bar {
+    display: flex !important;
+    justify-content: center !important;
+    gap: 20px !important;
+    font-size: 0.9rem !important;
+    background: rgba(255, 255, 255, 0.1) !important;
+    padding: 10px 20px !important;
+    border-radius: 30px !important;
+    width: fit-content !important;
+    margin: 1rem auto 0 !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+.session-bar p {
+    margin: 0 !important;
+}
+
+/* --- MENU TIPO BOTONES (ACTUALIZADO) --- */
+nav {
+    background-color: var(--primary-blue);
+    padding: 1rem 0; /* Un poco más de espacio arriba y abajo */
+    margin-bottom: 20px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* Estilo específico para los enlaces dentro del menú */
+nav ul li a {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background-color: var(--accent-blue); /* El azul que ya definiste */
+    padding: 8px 15px;    /* Tamaño del botón */
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;    /* Un poco más chica para que quepan todos */
+    transition: all 0.3s ease;
+    border-bottom: 3px solid rgba(0,0,0,0.2);
+    white-space: nowrap; /* Sombrita abajo para efecto 3D */
+}
+
+/* Efecto al pasar el mouse */
+nav ul li a:hover {
+    background-color: var(--accent-green) !important; /* Cambia a verde */
+    transform: translateY(-2px); /* Se eleva un poquito */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* --- ÁREA PRINCIPAL --- */
+main {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 20px;
+}
+
+/* --- TARJETAS DE CONTENIDO --- */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.welcome-card, .quick-card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e2e8f0;
+}
+
+.welcome-card h2, .quick-card h2 {
+    color: var(--accent-green);
+    margin-top: 0;
+    font-size: 1.5rem;
+}
+
+.quick-card h2 { color: var(--accent-blue); }
+
+.card-icon {
+    font-size: 3rem;
+    text-align: center;
+    margin: 1.5rem 0;
+}
+
+/* --- BOTÓN REINICIAR --- */
+.btn-restart {
+    display: block;
+    width: 200px;
+    margin: 2rem auto 0;
+    background-color: var(--accent-green);
+    color: white;
+    padding: 12px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: opacity 0.2s;
+}
+
+.btn-restart:hover {
+    opacity: 0.9;
+}
+
+/* --- FOOTER --- */
+footer {
+    text-align: center;
+    padding: 2rem;
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
